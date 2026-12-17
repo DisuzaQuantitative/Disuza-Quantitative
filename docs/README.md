@@ -35,7 +35,7 @@ Target architecture must never be read as current operating capability.
 | [`risk.md`](risk.md) | Current research-risk posture and target deployment controls |
 | [`regulatory.md`](regulatory.md) | Non-solicitation and public-claim posture |
 | [`faq.md`](faq.md) | Short answers to common questions |
-| [`team.md`](team.md) | Founder responsibilities and deliberately limited biographies |
+| [`team.md`](team.md) | Technical responsibilities and contact |
 | [`skills.md`](skills.md) | Demonstrated and developing capabilities |
 | [`downstream-alignment-checklist.md`](downstream-alignment-checklist.md) | Surfaces excluded from v4.0.0 that require later alignment |
 

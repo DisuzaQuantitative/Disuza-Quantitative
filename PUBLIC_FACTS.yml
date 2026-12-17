@@ -15,11 +15,8 @@ initiative:
   regulatory_authorization_claim: "none"
 
 leadership:
-  model: "Two-founder private initiative."
-  co_founders:
-    - name: "Yasmine Bendhiab"
-      responsibility: "Business, legal, and administrative coordination; non-technical role."
-      location: "Madrid, Spain."
+  model: "Founder-led private initiative."
+  public_profiles:
     - name: "Fares Bendhiab"
       responsibility: "Research architecture, quantitative engineering, and technical governance."
       location: "Bizerte, Tunisia."

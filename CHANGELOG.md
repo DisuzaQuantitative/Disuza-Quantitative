@@ -48,7 +48,7 @@ deployment, integration, trading activity, or performance.
 - Separated the current engine route's purged and embargoed anchored
   walk-forward plus DSR controls from CPCV and PBO programme methods that apply
   only where their evaluation geometry supports them.
-- Corrected the public non-technical business, legal, and administrative role.
+- Focused the team page on technical responsibilities and general inquiries.
 - Consolidated the architecture into one target-only Mermaid diagram and kept
   superseded documentation paths as one-major-version compatibility stubs.
 - Rebuilt the 1200×630 Open Graph image around pre-deployment systematic
