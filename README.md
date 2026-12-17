@@ -128,7 +128,7 @@ performance.
 | [Technology](docs/technology.md) | Tools used or evaluated in R&D |
 | [Regulatory](docs/regulatory.md) | Public disclaimers and non-claims |
 | [FAQ](docs/faq.md) | Short answers about scope and status |
-| [Team](docs/team.md) | Public project roles |
+| [Team](docs/team.md) | Technical responsibilities and contact |
 | [Downstream alignment](docs/downstream-alignment-checklist.md) | Post-release checklist for surfaces excluded from v4.0.0 |
 
 ## Repository boundaries
